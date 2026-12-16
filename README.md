@@ -1,5 +1,11 @@
 # Polar Night Defensive Dip + Gated Trend
 
+[![make.fun · u-gentle-badger-68-polar-night-sol-c2a96242](https://make.fun/badge/u-gentle-badger-68-polar-night-sol-c2a96242.svg)](https://make.fun/bounty/u-gentle-badger-68-polar-night-sol-c2a96242?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-badger-68-polar-night-sol-c2a96242)
+[![rank](https://make.fun/badge/u-gentle-badger-68-polar-night-sol-c2a96242/giber76/polar-night-sol-sprint/rank.svg)](https://make.fun/bounty/u-gentle-badger-68-polar-night-sol-c2a96242/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-badger-68-polar-night-sol-c2a96242)
+[![reward](https://make.fun/badge/u-gentle-badger-68-polar-night-sol-c2a96242/giber76/polar-night-sol-sprint/reward.svg)](https://make.fun/bounty/u-gentle-badger-68-polar-night-sol-c2a96242?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-badger-68-polar-night-sol-c2a96242)
+
+Bounty: https://make.fun/bounty/u-gentle-badger-68-polar-night-sol-c2a96242
+
 Entry for make.fun "Polar Night SOL Hourly Sprint" (bars-replay/v1, hourly
 Solana bars, 3-day final window, long only, 25% weight cap, must beat
 buy-and-hold, >= 8 trades, max drawdown <= 25%).

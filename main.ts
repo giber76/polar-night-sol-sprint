@@ -143,7 +143,9 @@ await runBars({
     // Dip entries.
     const candidates = symbols
       .filter((s) => !state.positions.has(s) && (cooldownUntil.get(s) ?? -1) <= t)
-      .filter((s) => { const g = sigs.get(s); return g !== undefined && g.macdHist > 0 && g.cci <= CCI_ENTRY; })
+      // Falling-knife guard: skip a dip whose 12-bar momentum is already
+      // deeply negative, however oversold CCI says it is.
+      .filter((s) => { const g = sigs.get(s); return g !== undefined && g.macdHist > 0 && g.cci <= CCI_ENTRY && g.mom12 > -0.06; })
       .sort((a, b) => sigs.get(b)!.mom12 - sigs.get(a)!.mom12);
     const room = MAX_POS - state.positions.size;
     for (const s of candidates.slice(0, Math.max(0, room))) buy(s, equity * STAKE);
